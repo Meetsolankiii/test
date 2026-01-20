@@ -1,0 +1,8 @@
+cd
+mkdir
+rmdir
+cat file
+cat > file
+cat >>file
+nano test.sh
+base or sh file_name
